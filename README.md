@@ -2,6 +2,12 @@
 
 A Tetris-inspired coding terminal that transforms OpenCode into a retro arcade experience. Watch tetrominoes fall behind your code, track your session stats like a high score board, and treat every clean build as a line clear.
 
+## Demo
+
+[![Stacktrace demo](./assets/preview.gif)](./assets/demo.mp4)
+
+*Click the preview to watch the full demo video*
+
 Because debugging is just another puzzle game — and every function is a piece that needs to fit.
 
 ## Features
