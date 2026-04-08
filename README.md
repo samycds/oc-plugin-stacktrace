@@ -41,30 +41,19 @@ Because debugging is just another puzzle game — and every function is a piece 
 
 ## Installation
 
-### From npm (once published)
+### Local Installation
 
-Install from the CLI:
-
-```bash
-opencode plugin oc-plugin-stacktrace
-```
-
-Or from OpenCode commands:
-
-1. Press `Ctrl+P`
-2. Select `Install Plugin`
-3. Enter `oc-plugin-stacktrace`
-
-### Local Development Install
-
-1. Clone this repository:
+1. Clone or download this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/oc-plugin-stacktrace.git
-cd oc-plugin-stacktrace
+git clone https://github.com/samycds/oc-plugin-stacktrace.git
 ```
 
-2. Add to your OpenCode config (`~/.config/opencode/tui.json`):
+Or download and extract the ZIP from GitHub.
+
+2. Add the plugin to your OpenCode TUI config:
+
+Edit `~/.config/opencode/tui.json` (or `~/.opencode/tui.json` on some systems):
 
 ```json
 {
@@ -75,7 +64,30 @@ cd oc-plugin-stacktrace
 }
 ```
 
+For example, if you cloned it to your projects folder:
+
+```json
+{
+  "$schema": "https://opencode.ai/tui.json",
+  "plugin": [
+    "/Users/yourname/projects/oc-plugin-stacktrace"
+  ]
+}
+```
+
 3. Restart OpenCode
+
+The plugin will auto-install the theme and boot sequence on first load.
+
+### Future: Install from npm
+
+Once published to npm, you'll be able to install with:
+
+```bash
+opencode plugin oc-plugin-stacktrace
+```
+
+Or via OpenCode command palette (`Ctrl+P` → `Install Plugin` → `oc-plugin-stacktrace`).
 
 ## Commands
 
