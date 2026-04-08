@@ -1,0 +1,4 @@
+.opencode/
+.git/
+*.log
+.DS_Store
